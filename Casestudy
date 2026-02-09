@@ -1,0 +1,9 @@
+class Service {
+    int add(int a,int b){ return a+b; }
+    int add(int a,int b,int c){ return a+b+c; }
+    public static void main(String[] a){
+        Service s=new Service();
+        System.out.println(s.add(2,3));
+        System.out.println(s.add(1,2,3));
+    }
+}
